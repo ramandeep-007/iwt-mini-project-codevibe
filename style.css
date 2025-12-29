@@ -1,0 +1,379 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background-color: whitesmoke;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    height: 50px;
+    width: auto;
+    border: 2px solid #333;
+    border-radius: 6px;
+}
+.brand-name {
+    font-size: 26px;
+    font-weight: bold;
+    color: #333;
+    align-items: left;
+}
+.menu a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    margin-right: 15px;
+}
+
+.menu a:hover {
+    color: #e74c3c;
+}
+
+.login-btn {
+    background-color: #e74c3c !important;
+    color: #fff !important;
+    border-radius: 5px;
+    padding: 6px 14px;
+}
+
+.login-btn:hover {
+    background-color: #c0392b !important;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 90px 70px;
+    background: linear-gradient(to right, #fff1f1, #f9f9f9);
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #e74c3c;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.hero-image img {
+    width: 420px;
+    border-radius: 5px;
+    box-shadow: 0px 10px 10px rgb(171, 169, 169);
+}
+
+.hero-btn {
+    padding: 12px 26px;
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.hero-btn:hover {
+    background-color: #c0392b;
+}
+
+.history,
+.courses,
+.value-pack,
+.about,
+.contact,
+.login-section {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.history-text {
+    max-width: 800px;
+    margin: 0 auto 45px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.history-points {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.history-card {
+    width: 230px;
+    padding: 22px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.history-card h4 {
+    color: #e74c3c;
+    margin-bottom: 8px;
+}
+
+.courses {
+    background-color: #fafafa;
+}
+
+.courses-title {
+    font-size: 34px;
+    margin-bottom: 50px;
+}
+
+.course-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+    height: 100%;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+}
+
+.course-card h3 {
+    color: #e74c3c;
+    margin-bottom: 10px;
+}
+
+.price {
+    margin-bottom: 15px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    margin-right: 8px;
+}
+
+.new-price {
+    color: #27ae60;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.course-card button {
+    padding: 8px 16px;
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.value-pack {
+    background-color: #fff1f1;
+}
+
+.value-title {
+    font-size: 34px;
+    color: #e74c3c;
+}
+
+.value-subtitle {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.value-card {
+    max-width: 480px;
+    margin: auto;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.value-card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.value-card ul li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+.teachers {
+    padding: 80px 60px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.teachers-title {
+    font-size: 34px;
+    color: #e74c3c;
+    margin-bottom: 10px;
+}
+
+.teachers-subtitle {
+    color: #555;
+    margin-bottom: 50px;
+}
+
+.teachers-container {
+    gap: 30px;
+}
+
+.teacher-card {
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    text-align: center;
+}
+
+.teacher-card:hover {
+    transform: translateY(-8px);
+}
+
+.teacher-card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.teacher-card h4 {
+    color: #e74c3c;
+    margin-bottom: 5px;
+}
+
+.teacher-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.about {
+    padding: 60px 50px;
+    background-color: #ffffff;
+}
+
+.about:nth-child(even) {
+    background-color: #f9f9f9; /* subtle section separation */
+}
+
+.about-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.about-text {
+    max-width: 850px;
+    margin: 0 auto 20px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.about ul {
+    padding-left: 20px;
+}
+
+.about ul li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #444;
+}
+
+.about-text strong {
+    color: #333;
+}
+
+
+.contact {
+    background-color: #fafafa;
+}
+
+.contact-card {
+    max-width: 500px;
+    margin: 35px auto 0;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+.login-section {
+    background-color: #fff1f1;
+}
+
+.login-title {
+    font-size: 34px;
+    margin-bottom: 50px;
+    color: #e74c3c;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.login-box {
+    width: 320px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease;
+}
+
+.login-box:hover {
+    transform: translateY(-6px);
+}
+
+.login-box h3 {
+    margin-bottom: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background-color: #f2f2f2;
+    font-size: 14px;
+    color: #555;
+}
